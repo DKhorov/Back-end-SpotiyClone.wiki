@@ -2,8 +2,6 @@
 
 <div align="center">
   
-  ![SpotifyClone Logo](/logo/Clone.png)
-  
   [![GitHub license](https://img.shields.io/github/license/scrollDynasty/Back-end-SpotiyClone?style=flat-square)](LICENSE)
   [![GitHub stars](https://img.shields.io/github/stars/scrollDynasty/Back-end-SpotiyClone?style=flat-square)](https://github.com/scrollDynasty/Back-end-SpotiyClone/stargazers)
   [![GitHub forks](https://img.shields.io/github/forks/scrollDynasty/Back-end-SpotiyClone?style=flat-square)](https://github.com/scrollDynasty/Back-end-SpotiyClone/network)
