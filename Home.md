@@ -2,7 +2,7 @@
 
 <div align="center">
   
-  ![SpotifyClone Logo](https://i.imgur.com/XYZ123.png)
+  ![SpotifyClone Logo](/logo/Clone.png)
   
   [![GitHub license](https://img.shields.io/github/license/scrollDynasty/Back-end-SpotiyClone?style=flat-square)](LICENSE)
   [![GitHub stars](https://img.shields.io/github/stars/scrollDynasty/Back-end-SpotiyClone?style=flat-square)](https://github.com/scrollDynasty/Back-end-SpotiyClone/stargazers)
@@ -15,7 +15,7 @@
 
 ## 👋 Добро пожаловать в Wiki проекта Back-end-SpotiyClone!
 
-Это руководство содержит всю необходимую информацию для разработчиков, которые хотят присоединиться к проекту или использовать его в своих целях. Наша цель — создать мощный, безопасный и масштабируемый бэкенд для музыкального стриминг-сервиса.
+Это руководство содержит всю необходимую информацию для разработчиков, которые хотят присоединиться к проекту или использовать его в своих целях. Наша цель — создать мощный, безопасный и масштабируемый бэкенд для музыкального стриминг-сервиса.s
 
 ## 📑 Содержание
 
